@@ -123,6 +123,7 @@
     </ItemGroup>
     <ItemGroup>
         <EmbeddedResource Include="translations\English.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
         <EmbeddedResource Include="assets\afterdeath"/>
         <Content Include="ILRepack.targets"/>
         <Content Include="Libs\LocalizationManager.dll">
